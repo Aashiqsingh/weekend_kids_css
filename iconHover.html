@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .box{
+        height: 150px;
+        width: 100%;
+        background-color: green;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+    .circle{
+        height: 70px;
+        width: 70px;
+        background-color: white;
+        border-radius: 50%;
+        text-align: center;
+        line-height: 70px;
+    }
+    i{
+        font-size: 20px;
+        transition: 0.5s;
+    }
+    i:hover{
+        transform: scale(2);
+        transition: 0.5s;
+    }
+    .fa-linkedin:hover{
+        color: blue;
+    }
+    .fa-twitter:hover{
+        color: skyblue;
+    }
+    .fa-square-instagram:hover {
+    color: #E1306C;
+}
+    .fa-youtube:hover{
+        color: red;
+    }
+    .fa-square-facebook:hover{
+        color: blueviolet;
+    }
+</style>
+<body>
+
+    <div class="box">
+        <div class="circle"><i class="fa-brands fa-linkedin"></i></div>
+        <div class="circle"><i class="fa-brands fa-twitter"></i></div>
+        <div class="circle"><i class="fa-brands fa-github"></i></div>
+        <div class="circle"><i class="fa-brands fa-square-instagram"></i></div>
+        <div class="circle"><i class="fa-brands fa-youtube"></i></div>
+        <div class="circle"><i class="fa-brands fa-square-facebook"></i></div>
+    </div>
+    
+</body>
+</html>
